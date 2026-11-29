@@ -1,16 +1,27 @@
+<!-- header:start -->
+<h1 align="center">OpenMeter</h1>
+
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/openmeter_mark.png" width="144" alt="OpenMeter" />
+  <a href="https://redzikowski.com/portfolio/openmeter"><img src="docs/readme/icon.png" alt="OpenMeter" width="128" height="128"></a>
 </p>
 
-# OpenMeter
-
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenMeter – Android" width="460">
+  <strong>Piętnaście mierników z czujników, które telefon i tak ma: od decybelomierza po sejsmograf.</strong><br>
+  <em>Fifteen meters built on sensors your phone already has: from a sound level meter to a seismograph.</em>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openmeter">redzikowski.com/portfolio/openmeter</a></p>
-<!-- posters:end -->
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openmeter"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenMeter?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Katalog mierników telefonu" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Decybelomierz z wartościami Leq, min i maks" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenMeter – Mierniki (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Mierniki i czujniki telefonu w jednym miejscu – czarno-biały interfejs (ciemny AMOLED albo jasny), bez reklam, open source. Po polsku i po angielsku.
 
@@ -78,3 +89,13 @@ MIT
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenMeter – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openmeter">redzikowski.com/portfolio/openmeter</a></p>
+<!-- posters:end -->
