@@ -27,6 +27,7 @@ import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.BugReport
 import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.LocalCafe
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.DeleteSweep
 import androidx.compose.material.icons.rounded.Edit
@@ -321,6 +322,9 @@ fun AboutScreen(onBack: () -> Unit, onFeedback: () -> Unit) {
         }
         Pill(stringResource(R.string.about_coffee), icon = Icons.Rounded.LocalCafe, active = true, modifier = Modifier.fillMaxWidth()) {
             context.openUrl("https://buycoffee.to/adamredzikowski")
+        }
+        Pill("PayPal", icon = Icons.Rounded.Payments, modifier = Modifier.fillMaxWidth()) {
+            context.openUrl("https://paypal.me/AdamRedzikowski")
         }
     }
 }
